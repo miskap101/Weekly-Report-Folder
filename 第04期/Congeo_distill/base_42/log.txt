@@ -1,0 +1,776 @@
+
+Model: convnext_base.fb_in22k_ft_in1k_384
+{'input_size': (3, 384, 384), 'interpolation': 'bicubic', 'mean': (0.485, 0.456, 0.406), 'std': (0.229, 0.224, 0.225), 'crop_pct': 1.0, 'crop_mode': 'squash'}
+GPUs available: 1
+
+Image Size Sat: (384, 384)
+Image Size Ground: (140, 768)
+Mean: (0.485, 0.456, 0.406)
+Std:  (0.229, 0.224, 0.225)
+
+Reference Images Test: 8884
+Query Images Test: 8884
+
+Reference Images Train: 35532
+Query Images Train: 35532
+
+Scheduler: cosine - max LR: 0.0001
+Warmup Epochs: 1  - Warmup Steps: 2221
+Train Epochs:  60 - Train Steps:  133260
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 145
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 36032 - Last Element ID: 8505
+
+------------------------------[Epoch: 1]------------------------------
+Epoch: 1, Train Loss = 2.507, Lr = 0.000100
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 101
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 30801 - Last Element ID: 43725
+
+------------------------------[Epoch: 2]------------------------------
+Epoch: 2, Train Loss = 1.811, Lr = 0.000100
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 94
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 41204 - Last Element ID: 8717
+
+------------------------------[Epoch: 3]------------------------------
+Epoch: 3, Train Loss = 1.678, Lr = 0.000100
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 104
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 211 - Last Element ID: 36982
+
+------------------------------[Epoch: 4]------------------------------
+Epoch: 4, Train Loss = 1.604, Lr = 0.000099
+
+------------------------------[Evaluate]------------------------------
+
+Extract Features:
+Compute Scores:
+Recall@1: 12.1679 - Recall@5: 29.0747 - Recall@10: 37.9671 - Recall@top1: 72.1747
+
+Extract Features:
+Compute Scores Train:
+Recall@1: 7.0444 - Recall@5: 17.6770 - Recall@10: 24.2936 - Recall@top1: 75.8753
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 23
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 17168 - Last Element ID: 9276
+
+------------------------------[Epoch: 5]------------------------------
+Epoch: 5, Train Loss = 1.868, Lr = 0.000099
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 114
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 36765 - Last Element ID: 17471
+
+------------------------------[Epoch: 6]------------------------------
+Epoch: 6, Train Loss = 1.697, Lr = 0.000098
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 13
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 1703 - Last Element ID: 8197
+
+------------------------------[Epoch: 7]------------------------------
+Epoch: 7, Train Loss = 1.626, Lr = 0.000097
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 32
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 39656 - Last Element ID: 25448
+
+------------------------------[Epoch: 8]------------------------------
+Epoch: 8, Train Loss = 1.579, Lr = 0.000097
+
+------------------------------[Evaluate]------------------------------
+
+Extract Features:
+Compute Scores:
+Recall@1: 26.8348 - Recall@5: 49.4935 - Recall@10: 59.1738 - Recall@top1: 84.3877
+
+Extract Features:
+Compute Scores Train:
+Recall@1: 22.5825 - Recall@5: 42.6770 - Recall@10: 51.6183 - Recall@top1: 89.3758
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 20
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 516 - Last Element ID: 32503
+
+------------------------------[Epoch: 9]------------------------------
+Epoch: 9, Train Loss = 1.563, Lr = 0.000096
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 10
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 12117 - Last Element ID: 25455
+
+------------------------------[Epoch: 10]------------------------------
+Epoch: 10, Train Loss = 1.532, Lr = 0.000094
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 7
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 39901 - Last Element ID: 3629
+
+------------------------------[Epoch: 11]------------------------------
+Epoch: 11, Train Loss = 1.513, Lr = 0.000093
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 22
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 40452 - Last Element ID: 16656
+
+------------------------------[Epoch: 12]------------------------------
+Epoch: 12, Train Loss = 1.496, Lr = 0.000092
+
+------------------------------[Evaluate]------------------------------
+
+Extract Features:
+Compute Scores:
+Recall@1: 31.7537 - Recall@5: 54.1310 - Recall@10: 63.2936 - Recall@top1: 86.5714
+
+Extract Features:
+Compute Scores Train:
+Recall@1: 30.8088 - Recall@5: 52.3528 - Recall@10: 61.2293 - Recall@top1: 92.6348
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 16
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 2587 - Last Element ID: 42779
+
+------------------------------[Epoch: 13]------------------------------
+Epoch: 13, Train Loss = 1.481, Lr = 0.000090
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 0
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 24663 - Last Element ID: 19264
+
+------------------------------[Epoch: 14]------------------------------
+Epoch: 14, Train Loss = 1.462, Lr = 0.000089
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 8
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 11749 - Last Element ID: 20764
+
+------------------------------[Epoch: 15]------------------------------
+Epoch: 15, Train Loss = 1.446, Lr = 0.000087
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 19
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 15147 - Last Element ID: 22416
+
+------------------------------[Epoch: 16]------------------------------
+Epoch: 16, Train Loss = 1.432, Lr = 0.000085
+
+------------------------------[Evaluate]------------------------------
+
+Extract Features:
+Compute Scores:
+Recall@1: 30.5380 - Recall@5: 53.7145 - Recall@10: 62.9671 - Recall@top1: 85.6258
+
+Extract Features:
+Compute Scores Train:
+Recall@1: 31.6869 - Recall@5: 55.0152 - Recall@10: 63.5596 - Recall@top1: 93.6424
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 85
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 19799 - Last Element ID: 6268
+
+------------------------------[Epoch: 17]------------------------------
+Epoch: 17, Train Loss = 1.425, Lr = 0.000083
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 4
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 10419 - Last Element ID: 25557
+
+------------------------------[Epoch: 18]------------------------------
+Epoch: 18, Train Loss = 1.416, Lr = 0.000081
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 1
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 29061 - Last Element ID: 20422
+
+------------------------------[Epoch: 19]------------------------------
+Epoch: 19, Train Loss = 1.407, Lr = 0.000079
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 11
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 13598 - Last Element ID: 39440
+
+------------------------------[Epoch: 20]------------------------------
+Epoch: 20, Train Loss = 1.400, Lr = 0.000077
+
+------------------------------[Evaluate]------------------------------
+
+Extract Features:
+Compute Scores:
+Recall@1: 36.8303 - Recall@5: 59.6353 - Recall@10: 67.8748 - Recall@top1: 87.5732
+
+Extract Features:
+Compute Scores Train:
+Recall@1: 41.1573 - Recall@5: 63.1149 - Recall@10: 70.3450 - Recall@top1: 94.8075
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 71
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 40861 - Last Element ID: 2690
+
+------------------------------[Epoch: 21]------------------------------
+Epoch: 21, Train Loss = 1.395, Lr = 0.000074
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 3
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 30413 - Last Element ID: 13081
+
+------------------------------[Epoch: 22]------------------------------
+Epoch: 22, Train Loss = 1.391, Lr = 0.000072
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 4
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 26870 - Last Element ID: 8376
+
+------------------------------[Epoch: 23]------------------------------
+Epoch: 23, Train Loss = 1.386, Lr = 0.000069
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 34
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 26484 - Last Element ID: 40695
+
+------------------------------[Epoch: 24]------------------------------
+Epoch: 24, Train Loss = 1.381, Lr = 0.000067
+
+------------------------------[Evaluate]------------------------------
+
+Extract Features:
+Compute Scores:
+Recall@1: 40.7474 - Recall@5: 62.2805 - Recall@10: 70.0360 - Recall@top1: 88.8113
+
+Extract Features:
+Compute Scores Train:
+Recall@1: 47.7767 - Recall@5: 68.3328 - Recall@10: 74.8649 - Recall@top1: 95.7756
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 85
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 42927 - Last Element ID: 4414
+
+------------------------------[Epoch: 25]------------------------------
+Epoch: 25, Train Loss = 1.380, Lr = 0.000064
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 33
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 1314 - Last Element ID: 34689
+
+------------------------------[Epoch: 26]------------------------------
+Epoch: 26, Train Loss = 1.375, Lr = 0.000062
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 23
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 26927 - Last Element ID: 30588
+
+------------------------------[Epoch: 27]------------------------------
+Epoch: 27, Train Loss = 1.369, Lr = 0.000059
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 0
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 37010 - Last Element ID: 21364
+
+------------------------------[Epoch: 28]------------------------------
+Epoch: 28, Train Loss = 1.366, Lr = 0.000057
+
+------------------------------[Evaluate]------------------------------
+
+Extract Features:
+Compute Scores:
+Recall@1: 44.5070 - Recall@5: 65.1733 - Recall@10: 72.5349 - Recall@top1: 89.3291
+
+Extract Features:
+Compute Scores Train:
+Recall@1: 54.1934 - Recall@5: 72.4446 - Recall@10: 77.9410 - Recall@top1: 96.0346
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 101
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 9339 - Last Element ID: 15458
+
+------------------------------[Epoch: 29]------------------------------
+Epoch: 29, Train Loss = 1.365, Lr = 0.000054
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 3
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 35876 - Last Element ID: 18414
+
+------------------------------[Epoch: 30]------------------------------
+Epoch: 30, Train Loss = 1.362, Lr = 0.000051
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 39
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 18277 - Last Element ID: 6418
+
+------------------------------[Epoch: 31]------------------------------
+Epoch: 31, Train Loss = 1.359, Lr = 0.000049
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 52
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 9155 - Last Element ID: 10532
+
+------------------------------[Epoch: 32]------------------------------
+Epoch: 32, Train Loss = 1.356, Lr = 0.000046
+
+------------------------------[Evaluate]------------------------------
+
+Extract Features:
+Compute Scores:
+Recall@1: 46.8032 - Recall@5: 65.7924 - Recall@10: 72.3098 - Recall@top1: 88.5412
+
+Extract Features:
+Compute Scores Train:
+Recall@1: 59.2593 - Recall@5: 75.7852 - Recall@10: 80.7526 - Recall@top1: 96.6931
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 87
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 10120 - Last Element ID: 23468
+
+------------------------------[Epoch: 33]------------------------------
+Epoch: 33, Train Loss = 1.355, Lr = 0.000043
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 36
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 24635 - Last Element ID: 30362
+
+------------------------------[Epoch: 34]------------------------------
+Epoch: 34, Train Loss = 1.352, Lr = 0.000041
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 13
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 43211 - Last Element ID: 18264
+
+------------------------------[Epoch: 35]------------------------------
+Epoch: 35, Train Loss = 1.348, Lr = 0.000038
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 2
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 26792 - Last Element ID: 32683
+
+------------------------------[Epoch: 36]------------------------------
+Epoch: 36, Train Loss = 1.347, Lr = 0.000036
+
+------------------------------[Evaluate]------------------------------
+
+Extract Features:
+Compute Scores:
+Recall@1: 48.3341 - Recall@5: 67.5484 - Recall@10: 74.0995 - Recall@top1: 88.8676
+
+Extract Features:
+Compute Scores Train:
+Recall@1: 63.1009 - Recall@5: 78.1211 - Recall@10: 82.6382 - Recall@top1: 96.8310
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 6
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 14623 - Last Element ID: 12476
+
+------------------------------[Epoch: 37]------------------------------
+Epoch: 37, Train Loss = 1.346, Lr = 0.000033
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 26
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 11014 - Last Element ID: 23470
+
+------------------------------[Epoch: 38]------------------------------
+Epoch: 38, Train Loss = 1.343, Lr = 0.000031
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 28
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 27457 - Last Element ID: 33802
+
+------------------------------[Epoch: 39]------------------------------
+Epoch: 39, Train Loss = 1.341, Lr = 0.000028
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 4
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 5710 - Last Element ID: 11389
+
+------------------------------[Epoch: 40]------------------------------
+Epoch: 40, Train Loss = 1.340, Lr = 0.000026
+
+------------------------------[Evaluate]------------------------------
+
+Extract Features:
+Compute Scores:
+Recall@1: 51.0468 - Recall@5: 70.1036 - Recall@10: 75.7317 - Recall@top1: 89.8019
+
+Extract Features:
+Compute Scores Train:
+Recall@1: 66.1319 - Recall@5: 80.3586 - Recall@10: 84.5829 - Recall@top1: 97.7344
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 2
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 30367 - Last Element ID: 24427
+
+------------------------------[Epoch: 41]------------------------------
+Epoch: 41, Train Loss = 1.338, Lr = 0.000024
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 6
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 16536 - Last Element ID: 17178
+
+------------------------------[Epoch: 42]------------------------------
+Epoch: 42, Train Loss = 1.337, Lr = 0.000021
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 32
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 2111 - Last Element ID: 30652
+
+------------------------------[Epoch: 43]------------------------------
+Epoch: 43, Train Loss = 1.337, Lr = 0.000019
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 39
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 17144 - Last Element ID: 18124
+
+------------------------------[Epoch: 44]------------------------------
+Epoch: 44, Train Loss = 1.334, Lr = 0.000017
+
+------------------------------[Evaluate]------------------------------
+
+Extract Features:
+Compute Scores:
+Recall@1: 51.9136 - Recall@5: 69.7096 - Recall@10: 75.9005 - Recall@top1: 89.3179
+
+Extract Features:
+Compute Scores Train:
+Recall@1: 67.9050 - Recall@5: 81.1578 - Recall@10: 85.3737 - Recall@top1: 97.7626
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 25
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 23921 - Last Element ID: 20896
+
+------------------------------[Epoch: 45]------------------------------
+Epoch: 45, Train Loss = 1.333, Lr = 0.000015
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 13
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 43978 - Last Element ID: 18228
+
+------------------------------[Epoch: 46]------------------------------
+Epoch: 46, Train Loss = 1.332, Lr = 0.000013
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 30
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 14476 - Last Element ID: 13597
+
+------------------------------[Epoch: 47]------------------------------
+Epoch: 47, Train Loss = 1.332, Lr = 0.000012
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 132
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 40672 - Last Element ID: 30137
+
+------------------------------[Epoch: 48]------------------------------
+Epoch: 48, Train Loss = 1.332, Lr = 0.000010
+
+------------------------------[Evaluate]------------------------------
+
+Extract Features:
+Compute Scores:
+Recall@1: 51.8685 - Recall@5: 70.2949 - Recall@10: 76.3057 - Recall@top1: 90.1396
+
+Extract Features:
+Compute Scores Train:
+Recall@1: 70.0355 - Recall@5: 82.8830 - Recall@10: 86.5670 - Recall@top1: 98.0834
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 62
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 2376 - Last Element ID: 24045
+
+------------------------------[Epoch: 49]------------------------------
+Epoch: 49, Train Loss = 1.329, Lr = 0.000008
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 19
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 38816 - Last Element ID: 23180
+
+------------------------------[Epoch: 50]------------------------------
+Epoch: 50, Train Loss = 1.328, Lr = 0.000007
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 22
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 2369 - Last Element ID: 5876
+
+------------------------------[Epoch: 51]------------------------------
+Epoch: 51, Train Loss = 1.327, Lr = 0.000006
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 3
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 31200 - Last Element ID: 27233
+
+------------------------------[Epoch: 52]------------------------------
+Epoch: 52, Train Loss = 1.328, Lr = 0.000004
+
+------------------------------[Evaluate]------------------------------
+
+Extract Features:
+Compute Scores:
+Recall@1: 53.4782 - Recall@5: 70.9815 - Recall@10: 76.6659 - Recall@top1: 89.9257
+
+Extract Features:
+Compute Scores Train:
+Recall@1: 70.8657 - Recall@5: 83.1532 - Recall@10: 86.7669 - Recall@top1: 97.9962
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 16
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 16806 - Last Element ID: 30770
+
+------------------------------[Epoch: 53]------------------------------
+Epoch: 53, Train Loss = 1.326, Lr = 0.000003
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 13
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 31950 - Last Element ID: 44086
+
+------------------------------[Epoch: 54]------------------------------
+Epoch: 54, Train Loss = 1.326, Lr = 0.000003
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 190
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 14958 - Last Element ID: 19548
+
+------------------------------[Epoch: 55]------------------------------
+Epoch: 55, Train Loss = 1.327, Lr = 0.000002
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 2
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 38261 - Last Element ID: 15786
+
+------------------------------[Epoch: 56]------------------------------
+Epoch: 56, Train Loss = 1.327, Lr = 0.000001
+
+------------------------------[Evaluate]------------------------------
+
+Extract Features:
+Compute Scores:
+Recall@1: 53.9622 - Recall@5: 70.8352 - Recall@10: 76.4520 - Recall@top1: 89.5317
+
+Extract Features:
+Compute Scores Train:
+Recall@1: 71.7607 - Recall@5: 83.8343 - Recall@10: 87.3635 - Recall@top1: 98.0525
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 1
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 11823 - Last Element ID: 43830
+
+------------------------------[Epoch: 57]------------------------------
+Epoch: 57, Train Loss = 1.325, Lr = 0.000001
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 25
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 30563 - Last Element ID: 33944
+
+------------------------------[Epoch: 58]------------------------------
+Epoch: 58, Train Loss = 1.326, Lr = 0.000000
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 39
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 19243 - Last Element ID: 3324
+
+------------------------------[Epoch: 59]------------------------------
+Epoch: 59, Train Loss = 1.327, Lr = 0.000000
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 88
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 1946 - Last Element ID: 42535
+
+------------------------------[Epoch: 60]------------------------------
+Epoch: 60, Train Loss = 1.327, Lr = 0.000000
+
+------------------------------[Evaluate]------------------------------
+
+Extract Features:
+Compute Scores:
+Recall@1: 54.4462 - Recall@5: 72.3773 - Recall@10: 77.9154 - Recall@top1: 90.1396
+
+Extract Features:
+Compute Scores Train:
+Recall@1: 71.6537 - Recall@5: 83.7358 - Recall@10: 87.3297 - Recall@top1: 98.0693
+
+Shuffle Dataset:
+idx_pool: 0
+Original Length: 35532 - Length after Shuffle: 35520
+Break Counter: 48
+Pairs left out of last batch to avoid creating noise: 12
+First Element ID: 32408 - Last Element ID: 15216
