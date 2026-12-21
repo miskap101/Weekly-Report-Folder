@@ -1,0 +1,6 @@
+tag,seed,fov,noise,severity,r1_percent,r5_percent,r10_percent,rtop1_percent,checkpoint
+main_q2_c0p1,,0.0,none,1,98.24403421882036,99.47095902746511,99.65105808194507,99.78613237280504,/raid/fuyuhang/Myprojects/ConGeo_destill/ConGeo/runs/main_q2_c0p1/convnext_base.fb_in22k_ft_in1k_384/000028/weights_e56_55.3467.pth
+main_q2_c0p1,,70.0,none,1,34.4777127420081,53.039171544349394,59.950472760018016,79.98649257091401,/raid/fuyuhang/Myprojects/ConGeo_destill/ConGeo/runs/main_q2_c0p1/convnext_base.fb_in22k_ft_in1k_384/000028/weights_e56_55.3467.pth
+main_q2_c0p1,,90.0,none,1,54.76136875281404,72.0058532192706,77.58892390814948,90.33093201260694,/raid/fuyuhang/Myprojects/ConGeo_destill/ConGeo/runs/main_q2_c0p1/convnext_base.fb_in22k_ft_in1k_384/000028/weights_e56_55.3467.pth
+main_q2_c0p1,,180.0,none,1,92.36830256641153,97.91760468257542,98.80684376407024,99.69608284556506,/raid/fuyuhang/Myprojects/ConGeo_destill/ConGeo/runs/main_q2_c0p1/convnext_base.fb_in22k_ft_in1k_384/000028/weights_e56_55.3467.pth
+main_q2_c0p1,,360.0,none,1,86.39126519585773,95.28365601080594,96.71319225574065,98.87438090950023,/raid/fuyuhang/Myprojects/ConGeo_destill/ConGeo/runs/main_q2_c0p1/convnext_base.fb_in22k_ft_in1k_384/000028/weights_e56_55.3467.pth
