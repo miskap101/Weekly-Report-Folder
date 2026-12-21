@@ -1,0 +1,6 @@
+tag,seed,fov,noise,severity,r1_percent,r5_percent,r10_percent,rtop1_percent,checkpoint
+kd_mask_c0p1,42,0.0,none,1,98.10895992796038,99.44844664565511,99.60603331832509,99.80864475461505,/raid/fuyuhang/Myprojects/ConGeo/ConGeo/runs/kd_mask_c0p1/convnext_base.fb_in22k_ft_in1k_384/154139/weights_e60_55.2229.pth
+kd_mask_c0p1,42,70.0,none,1,35.05177847816299,52.971634398919406,60.15308419630797,79.86267447095902,/raid/fuyuhang/Myprojects/ConGeo/ConGeo/runs/kd_mask_c0p1/convnext_base.fb_in22k_ft_in1k_384/154139/weights_e60_55.2229.pth
+kd_mask_c0p1,42,90.0,none,1,53.96217919855921,71.93831607384061,77.90409725348943,90.81494822152185,/raid/fuyuhang/Myprojects/ConGeo/ConGeo/runs/kd_mask_c0p1/convnext_base.fb_in22k_ft_in1k_384/154139/weights_e60_55.2229.pth
+kd_mask_c0p1,42,180.0,none,1,92.06438541197659,97.86132372805044,98.77307519135525,99.71859522737505,/raid/fuyuhang/Myprojects/ConGeo/ConGeo/runs/kd_mask_c0p1/convnext_base.fb_in22k_ft_in1k_384/154139/weights_e60_55.2229.pth
+kd_mask_c0p1,42,360.0,none,1,86.18865375956776,95.4412426834759,96.91580369203062,99.0207113912652,/raid/fuyuhang/Myprojects/ConGeo/ConGeo/runs/kd_mask_c0p1/convnext_base.fb_in22k_ft_in1k_384/154139/weights_e60_55.2229.pth
